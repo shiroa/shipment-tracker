@@ -1,0 +1,551 @@
+{
+  "tpdoc_num": "900000002",
+  "has_import_shipment": false,
+  "is_container_search": false,
+  "is_split_combine_part_load": false,
+  "is_cancelled_shipment": false,
+  "unassigned_containers": 0,
+  "last_update_time": "2025-10-08T17:01:03.000Z",
+  "origin": {
+    "terminal": "YanTian Intl. Container Terminal",
+    "geo_site": "1PVA2R05ZGGHQ",
+    "city": "YANTIAN",
+    "state": "44",
+    "country": "CHINA",
+    "country_code": "CN",
+    "geoid_city": "1PVA2R05ZGGHQ",
+    "site_type": "TERMINAL",
+    "location_code": "CNYATCT"
+  },
+  "destination": {
+    "terminal": null,
+    "geo_site": "2OMWT9119GY9R",
+    "city": "POOLER",
+    "state": "GA",
+    "country": "UNITED STATES",
+    "country_code": "US",
+    "geoid_city": "2OMWT9119GY9R",
+    "site_type": "CITY",
+    "location_code": "USPQO"
+  },
+  "containers": [
+    {
+      "container_num": "CNIU0000001",
+      "container_size": "20",
+      "container_type": "DRY",
+      "iso_code": "22G1",
+      "shipment_num": "900000002",
+      "operator": "MAEU",
+      "is_truck_details_available": false,
+      "origin": {
+        "terminal": "YanTian Intl. Container Terminal",
+        "geo_site": "1PVA2R05ZGGHQ",
+        "city": "YANTIAN",
+        "state": "44",
+        "country": "CHINA",
+        "country_code": "CN",
+        "geoid_city": "1PVA2R05ZGGHQ",
+        "site_type": "TERMINAL",
+        "location_code": "CNYATCT"
+      },
+      "destination": {
+        "terminal": null,
+        "geo_site": "2OMWT9119GY9R",
+        "city": "POOLER",
+        "state": "GA",
+        "country": "UNITED STATES",
+        "country_code": "US",
+        "geoid_city": "2OMWT9119GY9R",
+        "site_type": "CITY",
+        "location_code": "USPQO"
+      },
+      "locations": [
+        {
+          "terminal": "YanTian Intl. Container Terminal",
+          "geo_site": "1PVA2R05ZGGHQ",
+          "city": "YANTIAN",
+          "state": "44",
+          "country": "CHINA",
+          "country_code": "CN",
+          "geoid_city": "1PVA2R05ZGGHQ",
+          "site_type": "TERMINAL",
+          "location_code": "CNYATCT",
+          "events": [
+            {
+              "eventId": "13533806660",
+              "activity": "GATE-OUT",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": true,
+              "actfor": "EXP",
+              "transport_mode": "MVS",
+              "event_time": "2025-08-17T17:42:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13540159783",
+              "activity": "GATE-IN",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": false,
+              "actfor": "EXP",
+              "event_time": "2025-08-19T03:16:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13557105652",
+              "activity": "LOAD",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-08-22T06:58:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER DEPARTURE",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-08-23T08:32:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "APM TERMINALS LAZARO CARDENAS",
+          "geo_site": "TOPDPNOLFKKON",
+          "city": "LAZARO CARDENAS",
+          "state": "MC",
+          "country": "MEXICO",
+          "country_code": "MX",
+          "geoid_city": "TOPDPNOLFKKON",
+          "site_type": "TERMINAL",
+          "location_code": "MXLZCAP",
+          "events": [
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER ARRIVAL",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-13T22:59:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13659625190",
+              "activity": "DISCHARG",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-14T08:15:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13659703725",
+              "activity": "LOAD",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-14T09:06:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER DEPARTURE",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-14T15:50:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "SAVANNAH GARDEN CITY TERMINAL L738",
+          "geo_site": "0BRZHC3NCZFLD",
+          "city": "SAVANNAH",
+          "state": "GA",
+          "country": "UNITED STATES",
+          "country_code": "US",
+          "geoid_city": "0BRZHC3NCZFLD",
+          "site_type": "TERMINAL",
+          "location_code": "USSAVGC",
+          "events": [
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER ARRIVAL",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-26T22:52:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13722270560",
+              "activity": "DISCHARG",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-27T10:52:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13748987282",
+              "activity": "GATE-OUT",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": false,
+              "actfor": "DEL",
+              "transport_mode": "TRK",
+              "event_time": "2025-10-02T09:33:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "customer site",
+          "geo_site": null,
+          "city": "Pooler",
+          "state": "GA",
+          "country": "USA",
+          "country_code": "US",
+          "geoid_city": null,
+          "site_type": null,
+          "location_code": "USPQO",
+          "events": [
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CUSTOMER_GATE_IN",
+              "type": "EQUIPMENT",
+              "locationCode": "USPQO",
+              "stempty": false,
+              "actfor": "IMP",
+              "transport_mode": "TRK",
+              "event_time": "2025-10-02T09:51:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "SAVANNAH GARDEN CITY TERMINAL L738",
+          "geo_site": "0BRZHC3NCZFLD",
+          "city": "SAVANNAH",
+          "state": "GA",
+          "country": "UNITED STATES",
+          "country_code": "US",
+          "geoid_city": "0BRZHC3NCZFLD",
+          "site_type": "TERMINAL",
+          "location_code": "USSAVGC",
+          "events": [
+            {
+              "eventId": "13771217982",
+              "activity": "CONTAINER RETURN",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": true,
+              "event_time": "2025-10-08T11:53:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        }
+      ],
+      "eta_final_delivery": "2025-10-08T11:53:00.000",
+      "status": "COMPLETE",
+      "last_update_time": "2025-10-08T17:01:03Z",
+      "service_type_origin": "CONTAINER_YARD",
+      "service_type_destination": "STORE_DOOR"
+    },
+    {
+      "container_num": "SUDU0000001",
+      "container_size": "40",
+      "container_type": "DRY",
+      "iso_code": "45G1",
+      "shipment_num": "900000002",
+      "operator": "MAEU",
+      "is_truck_details_available": false,
+      "origin": {
+        "terminal": "YanTian Intl. Container Terminal",
+        "geo_site": "1PVA2R05ZGGHQ",
+        "city": "YANTIAN",
+        "state": "44",
+        "country": "CHINA",
+        "country_code": "CN",
+        "geoid_city": "1PVA2R05ZGGHQ",
+        "site_type": "TERMINAL",
+        "location_code": "CNYATCT"
+      },
+      "destination": {
+        "terminal": null,
+        "geo_site": "2OMWT9119GY9R",
+        "city": "POOLER",
+        "state": "GA",
+        "country": "UNITED STATES",
+        "country_code": "US",
+        "geoid_city": "2OMWT9119GY9R",
+        "site_type": "CITY",
+        "location_code": "USPQO"
+      },
+      "locations": [
+        {
+          "terminal": "YanTian Intl. Container Terminal",
+          "geo_site": "1PVA2R05ZGGHQ",
+          "city": "YANTIAN",
+          "state": "44",
+          "country": "CHINA",
+          "country_code": "CN",
+          "geoid_city": "1PVA2R05ZGGHQ",
+          "site_type": "TERMINAL",
+          "location_code": "CNYATCT",
+          "events": [
+            {
+              "eventId": "13533763835",
+              "activity": "GATE-OUT",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": true,
+              "actfor": "EXP",
+              "transport_mode": "MVS",
+              "event_time": "2025-08-17T17:30:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13544207424",
+              "activity": "GATE-IN",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": false,
+              "actfor": "EXP",
+              "event_time": "2025-08-19T19:53:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13561359328",
+              "activity": "LOAD",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-08-22T23:10:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER DEPARTURE",
+              "type": "EQUIPMENT",
+              "locationCode": "CNYATCT",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-08-23T08:32:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "APM TERMINALS LAZARO CARDENAS",
+          "geo_site": "TOPDPNOLFKKON",
+          "city": "LAZARO CARDENAS",
+          "state": "MC",
+          "country": "MEXICO",
+          "country_code": "MX",
+          "geoid_city": "TOPDPNOLFKKON",
+          "site_type": "TERMINAL",
+          "location_code": "MXLZCAP",
+          "events": [
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER ARRIVAL",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-13T22:59:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13659226399",
+              "activity": "DISCHARG",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK ATHABASCA",
+              "voyage_num": "533E",
+              "vessel_num": "N8F",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-14T03:39:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13659600084",
+              "activity": "LOAD",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-14T08:04:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER DEPARTURE",
+              "type": "EQUIPMENT",
+              "locationCode": "MXLZCAP",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-14T15:50:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "SAVANNAH GARDEN CITY TERMINAL L738",
+          "geo_site": "0BRZHC3NCZFLD",
+          "city": "SAVANNAH",
+          "state": "GA",
+          "country": "UNITED STATES",
+          "country_code": "US",
+          "geoid_city": "0BRZHC3NCZFLD",
+          "site_type": "TERMINAL",
+          "location_code": "USSAVGC",
+          "events": [
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CONTAINER ARRIVAL",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-26T22:52:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13722072065",
+              "activity": "DISCHARG",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": false,
+              "vessel_name": "MAERSK SHIVLING",
+              "voyage_num": "533E",
+              "vessel_num": "W09",
+              "transport_mode": "MVS",
+              "event_time": "2025-09-27T08:16:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13749003628",
+              "activity": "GATE-OUT",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": false,
+              "actfor": "DEL",
+              "transport_mode": "TRK",
+              "event_time": "2025-10-02T07:28:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "customer site",
+          "geo_site": null,
+          "city": "Pooler",
+          "state": "GA",
+          "country": "USA",
+          "country_code": "US",
+          "geoid_city": null,
+          "site_type": null,
+          "location_code": "USPQO",
+          "events": [
+            {
+              "eventId": "00000000-0000-4000-8000-000000000000",
+              "activity": "CUSTOMER_GATE_IN",
+              "type": "EQUIPMENT",
+              "locationCode": "USPQO",
+              "stempty": false,
+              "actfor": "IMP",
+              "transport_mode": "TRK",
+              "event_time": "2025-10-02T08:16:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "SAVANNAH GARDEN CITY TERMINAL L738",
+          "geo_site": "0BRZHC3NCZFLD",
+          "city": "SAVANNAH",
+          "state": "GA",
+          "country": "UNITED STATES",
+          "country_code": "US",
+          "geoid_city": "0BRZHC3NCZFLD",
+          "site_type": "TERMINAL",
+          "location_code": "USSAVGC",
+          "events": [
+            {
+              "eventId": "13766416282",
+              "activity": "CONTAINER RETURN",
+              "type": "EQUIPMENT",
+              "locationCode": "USSAVGC",
+              "stempty": true,
+              "event_time": "2025-10-07T12:57:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        }
+      ],
+      "eta_final_delivery": "2025-10-07T12:57:00.000",
+      "status": "COMPLETE",
+      "last_update_time": "2025-10-07T18:14:07Z",
+      "service_type_origin": "CONTAINER_YARD",
+      "service_type_destination": "STORE_DOOR"
+    }
+  ]
+}

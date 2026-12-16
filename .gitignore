@@ -1,0 +1,56 @@
+# ============================================================
+#  船期跟踪台 —— 版本控制忽略清单
+#  排除本机环境、运行期产物、业务输出与构建发布产物。
+# ============================================================
+
+# ---- Python ----
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- 运行期:浏览器桥的 Chrome profile(每家一个,合计 ~1 GB,可再生)----
+# 删掉后只是下次首查重新过 Cloudflare / EdgeOne / DataDome(5~20 秒/家)
+.browser_profile*/
+.bp_*/
+
+# ---- 运行期:导出与排障产物 ----
+output/
+*.log
+/查询汇总_*.csv
+/基础数据.txt
+
+# ---- 本地研究与历史留档(需要纳入版本管理时逐份审查)----
+research_*/
+archive/
+
+# ---- 构建与发布产物 ----
+build/
+dist/
+*.spec
+!ShipmentTracker.spec
+!packaging/*.spec
+
+# ---- 界面偏好 / 本机配置 ----
+config
+settings.ini
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
+
+# ---- 开源整理副本与临时工作文件 ----
+/pip-*/
+
+# ---- 环境变量与密钥材料(示例文件除外) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12

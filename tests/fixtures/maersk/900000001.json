@@ -1,0 +1,356 @@
+{
+  "tpdoc_num": "900000001",
+  "has_import_shipment": false,
+  "is_container_search": false,
+  "is_split_combine_part_load": false,
+  "is_cancelled_shipment": false,
+  "unassigned_containers": 0,
+  "last_update_time": "2025-07-09T19:58:39.000Z",
+  "origin": {
+    "terminal": "Dalian Port Container Terminal Co",
+    "geo_site": "1PW2GWK9A4TY3",
+    "city": "DALIAN",
+    "state": "21",
+    "country": "CHINA",
+    "country_code": "CN",
+    "geoid_city": "1PW2GWK9A4TY3",
+    "site_type": "TERMINAL",
+    "location_code": "CNDAIDT"
+  },
+  "destination": {
+    "terminal": "CAUCEDO TERMINAL",
+    "geo_site": "2CGCNXUU1NJDP",
+    "city": "CAUCEDO",
+    "state": null,
+    "country": "DOMINICAN REPUBLIC",
+    "country_code": "DO",
+    "geoid_city": "2CGCNXUU1NJDP",
+    "site_type": "TERMINAL",
+    "location_code": "DOZA6TM"
+  },
+  "containers": [
+    {
+      "container_num": "MSKU0000002",
+      "container_size": "40",
+      "container_type": "DRY",
+      "iso_code": "45G0",
+      "shipment_num": "900000001",
+      "operator": "MAEU",
+      "is_truck_details_available": false,
+      "origin": {
+        "terminal": "Dalian Port Container Terminal Co",
+        "geo_site": "1PW2GWK9A4TY3",
+        "city": "DALIAN",
+        "state": "21",
+        "country": "CHINA",
+        "country_code": "CN",
+        "geoid_city": "1PW2GWK9A4TY3",
+        "site_type": "TERMINAL",
+        "location_code": "CNDAIDT"
+      },
+      "destination": {
+        "terminal": "CAUCEDO TERMINAL",
+        "geo_site": "2CGCNXUU1NJDP",
+        "city": "CAUCEDO",
+        "state": null,
+        "country": "DOMINICAN REPUBLIC",
+        "country_code": "DO",
+        "geoid_city": "2CGCNXUU1NJDP",
+        "site_type": "TERMINAL",
+        "location_code": "DOZA6TM"
+      },
+      "locations": [
+        {
+          "terminal": "SINOTRANS DALIAN LOGISTICS CO.,LTD",
+          "geo_site": "21IGRM6DZKG5Y",
+          "city": "Dalian",
+          "state": null,
+          "country": "China",
+          "country_code": "CN",
+          "geoid_city": "21IGRM6DZKG5Y",
+          "site_type": "DEPOT",
+          "location_code": "CNDAIWY",
+          "events": [
+            {
+              "eventId": "13030581790",
+              "activity": "GATE-OUT",
+              "type": "EQUIPMENT",
+              "locationCode": "CNDAIWY",
+              "stempty": true,
+              "actfor": "EXP",
+              "event_time": "2025-04-24T14:24:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "Dalian Port Container Terminal Co",
+          "geo_site": "1PW2GWK9A4TY3",
+          "city": "DALIAN",
+          "state": "21",
+          "country": "CHINA",
+          "country_code": "CN",
+          "geoid_city": "1PW2GWK9A4TY3",
+          "site_type": "TERMINAL",
+          "location_code": "CNDAIDT",
+          "events": [
+            {
+              "eventId": "13049111869",
+              "activity": "GATE-IN",
+              "type": "EQUIPMENT",
+              "locationCode": "CNDAIDT",
+              "stempty": false,
+              "actfor": "EXP",
+              "event_time": "2025-04-29T08:22:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13057316027",
+              "activity": "LOAD",
+              "type": "EQUIPMENT",
+              "locationCode": "CNDAIDT",
+              "stempty": false,
+              "vessel_name": "ESL NHAVA SHEVA",
+              "voyage_num": "518S",
+              "vessel_num": "JZ8",
+              "transport_mode": "MVS",
+              "event_time": "2025-04-30T21:47:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13060038185",
+              "activity": "CONTAINER DEPARTURE",
+              "type": "EQUIPMENT",
+              "locationCode": "CNDAIDT",
+              "stempty": false,
+              "vessel_name": "ESL NHAVA SHEVA",
+              "voyage_num": "518S",
+              "vessel_num": "JZ8",
+              "transport_mode": "MVS",
+              "event_time": "2025-05-01T01:45:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "BUSAN NEW PORT TERMINAL CO.LTD",
+          "geo_site": "146PS27H0RZMO",
+          "city": "BUSAN",
+          "state": null,
+          "country": "KOREA, SOUTH",
+          "country_code": "KR",
+          "geoid_city": "146PS27H0RZMO",
+          "site_type": "TERMINAL",
+          "location_code": "KRBUSPN",
+          "events": [
+            {
+              "eventId": "13077152873",
+              "activity": "CONTAINER ARRIVAL",
+              "type": "EQUIPMENT",
+              "locationCode": "KRBUSPN",
+              "stempty": false,
+              "vessel_name": "ESL NHAVA SHEVA",
+              "voyage_num": "518S",
+              "vessel_num": "JZ8",
+              "transport_mode": "MVS",
+              "event_time": "2025-05-06T08:55:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13078799000",
+              "activity": "DISCHARG",
+              "type": "EQUIPMENT",
+              "locationCode": "KRBUSPN",
+              "stempty": false,
+              "vessel_name": "ESL NHAVA SHEVA",
+              "voyage_num": "518S",
+              "vessel_num": "JZ8",
+              "transport_mode": "MVS",
+              "event_time": "2025-05-06T16:20:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13121861171",
+              "activity": "LOAD",
+              "type": "EQUIPMENT",
+              "locationCode": "KRBUSPN",
+              "stempty": false,
+              "vessel_name": "MAERSK EL PALOMAR",
+              "voyage_num": "519E",
+              "vessel_num": "V5I",
+              "transport_mode": "MVS",
+              "event_time": "2025-05-15T17:58:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13124000852",
+              "activity": "CONTAINER DEPARTURE",
+              "type": "EQUIPMENT",
+              "locationCode": "KRBUSPN",
+              "stempty": false,
+              "vessel_name": "MAERSK EL PALOMAR",
+              "voyage_num": "519E",
+              "vessel_num": "V5I",
+              "transport_mode": "MVS",
+              "event_time": "2025-05-15T20:03:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "BALBOA PORT TERMINAL",
+          "geo_site": "3LQYK652KPB30",
+          "city": "BALBOA",
+          "state": null,
+          "country": "PANAMA",
+          "country_code": "PA",
+          "geoid_city": "3LQYK652KPB30",
+          "site_type": "TERMINAL",
+          "location_code": "PABLBPT",
+          "events": [
+            {
+              "eventId": "13253279211",
+              "activity": "CONTAINER ARRIVAL",
+              "type": "EQUIPMENT",
+              "locationCode": "PABLBPT",
+              "stempty": false,
+              "vessel_name": "MAERSK EL PALOMAR",
+              "voyage_num": "519E",
+              "vessel_num": "V5I",
+              "transport_mode": "MVS",
+              "event_time": "2025-06-14T09:59:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13292602931",
+              "activity": "DISCHARG",
+              "type": "EQUIPMENT",
+              "locationCode": "PABLBPT",
+              "stempty": false,
+              "vessel_name": "MAERSK EL PALOMAR",
+              "voyage_num": "519E",
+              "vessel_num": "V5I",
+              "transport_mode": "MVS",
+              "event_time": "2025-06-14T13:20:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13304577446",
+              "activity": "GATE-OUT",
+              "type": "EQUIPMENT",
+              "locationCode": "PABLBPT",
+              "stempty": false,
+              "actfor": "IMP",
+              "transport_mode": "RR",
+              "event_time": "2025-06-26T01:45:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "MANZANILLO TERMINAL",
+          "geo_site": "02H37PQ4ZLEX7",
+          "city": "MANZANILLO",
+          "state": null,
+          "country": "PANAMA",
+          "country_code": "PA",
+          "geoid_city": "02H37PQ4ZLEX7",
+          "site_type": "TERMINAL",
+          "location_code": "PAMANTM",
+          "events": [
+            {
+              "eventId": "13307078172",
+              "activity": "GATE-IN",
+              "type": "EQUIPMENT",
+              "locationCode": "PAMANTM",
+              "stempty": false,
+              "actfor": "IMP",
+              "transport_mode": "RR",
+              "event_time": "2025-06-26T08:24:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13330776238",
+              "activity": "LOAD",
+              "type": "EQUIPMENT",
+              "locationCode": "PAMANTM",
+              "stempty": false,
+              "vessel_name": "BURGUNDY",
+              "voyage_num": "527E",
+              "vessel_num": "L75",
+              "transport_mode": "FEO",
+              "event_time": "2025-07-02T00:18:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13333396201",
+              "activity": "CONTAINER DEPARTURE",
+              "type": "EQUIPMENT",
+              "locationCode": "PAMANTM",
+              "stempty": false,
+              "vessel_name": "BURGUNDY",
+              "voyage_num": "527E",
+              "vessel_num": "L75",
+              "transport_mode": "FEO",
+              "event_time": "2025-07-02T04:29:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        },
+        {
+          "terminal": "CAUCEDO TERMINAL",
+          "geo_site": "2CGCNXUU1NJDP",
+          "city": "CAUCEDO",
+          "state": null,
+          "country": "DOMINICAN REPUBLIC",
+          "country_code": "DO",
+          "geoid_city": "2CGCNXUU1NJDP",
+          "site_type": "TERMINAL",
+          "location_code": "DOZA6TM",
+          "events": [
+            {
+              "eventId": "13349583867",
+              "activity": "CONTAINER ARRIVAL",
+              "type": "EQUIPMENT",
+              "locationCode": "DOZA6TM",
+              "stempty": false,
+              "vessel_name": "BURGUNDY",
+              "voyage_num": "527E",
+              "vessel_num": "L75",
+              "transport_mode": "FEO",
+              "event_time": "2025-07-06T16:00:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13349476718",
+              "activity": "DISCHARG",
+              "type": "EQUIPMENT",
+              "locationCode": "DOZA6TM",
+              "stempty": false,
+              "vessel_name": "BURGUNDY",
+              "voyage_num": "527E",
+              "vessel_num": "L75",
+              "transport_mode": "FEO",
+              "event_time": "2025-07-06T17:00:00.000",
+              "event_time_type": "ACTUAL"
+            },
+            {
+              "eventId": "13364957704",
+              "activity": "STRIPPIN",
+              "type": "EQUIPMENT",
+              "locationCode": "DOZA6TM",
+              "stempty": true,
+              "event_time": "2025-07-09T15:05:00.000",
+              "event_time_type": "ACTUAL"
+            }
+          ]
+        }
+      ],
+      "eta_final_delivery": "2025-07-09T15:05:00.000",
+      "status": "COMPLETE",
+      "last_update_time": "2025-07-09T19:58:39Z",
+      "service_type_origin": "CONTAINER_YARD",
+      "service_type_destination": "CONTAINER_YARD"
+    }
+  ]
+}

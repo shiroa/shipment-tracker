@@ -1,0 +1,213 @@
+{
+  "unitListItem": [
+    {
+      "vpBrl": {
+        "vpBrl": [
+          {
+            "isShipWithWave": false,
+            "vesselName": "ZIM OPAL",
+            "countryCodeFrom": "US",
+            "portNameFrom": "SAVANNAH (GA)",
+            "legSequence": "2",
+            "portCodeFrom": "USSAV",
+            "routeCode": "SAVSNH2",
+            "vessel": "ZO4",
+            "voyage": "11",
+            "leg": "W",
+            "countryNameFrom": "U.S.A.",
+            "depotFrom": "TGC",
+            "depotTo": "TSH",
+            "leadtime": 0,
+            "depotNameFrom": "SAVANNAH - GARDEN CITY TERMINAL",
+            "depotNameTo": "SHANGHAI SHANGDONG INTL CONTAINER TERMIN",
+            "portCodeTo": "CNSNH",
+            "countryCodeTo": "CN",
+            "countryNameTo": "CHINA. PEOPLE'S REPUBLIC",
+            "portNameTo": "SHANGHAI (SH)",
+            "impLeg": "E",
+            "confirmFlag": "N",
+            "impVessel": "ZO4",
+            "impVesselName": "ZIM OPAL",
+            "impVoyage": "12",
+            "alternateLeg": "Y",
+            "routeLegStatus": "C",
+            "transportType": "V",
+            "allocStatus": "N",
+            "portFromType": "POL",
+            "portToType": "POD",
+            "sailingDateDt": "2026-08-14T05:00:00.000+03:00",
+            "berthSailingDate": "2026-08-14T01:00:00.000+03:00",
+            "sailingInd": "ETA",
+            "arrivalDateDt": "2026-09-13T21:30:00.000+03:00",
+            "berthArrivalDate": "2026-09-25T06:00:00.000+03:00",
+            "arrivalInd": "ETA",
+            "coordinates": []
+          },
+          {
+            "isShipWithWave": false,
+            "countryCodeFrom": "CN",
+            "portNameFrom": "SHANGHAI (SH)",
+            "legSequence": "3",
+            "portCodeFrom": "CNSNH",
+            "routeCode": "SAVSNH2",
+            "countryNameFrom": "CHINA. PEOPLE'S REPUBLIC",
+            "leadtime": 0,
+            "portCodeTo": "CNSNH",
+            "countryCodeTo": "CN",
+            "countryNameTo": "CHINA. PEOPLE'S REPUBLIC",
+            "portNameTo": "SHANGHAI (SH)",
+            "confirmFlag": "N",
+            "alternateLeg": "N",
+            "routeLegStatus": "W",
+            "allocStatus": "N",
+            "portFromType": "POD",
+            "portToType": "DEL",
+            "sailingInd": "ETA",
+            "arrivalDateDt": "2026-09-27T06:00:00.000+03:00",
+            "arrivalInd": "ETA",
+            "coordinates": []
+          }
+        ]
+      },
+      "extendedData": {
+        "showUsTracingStatus": false,
+        "consTypeParamForUsTracing": "ct",
+        "isConsRejected": false
+      },
+      "unitPrefix": "TCLU",
+      "unitNo": "0000001",
+      "cycleStatus": "O",
+      "cycleStatusDesc": "Open",
+      "finalEta": {
+        "etaPodDate": "2026-09-13T21:30:00.000+03:00",
+        "etaDelDate": "2026-09-27T06:00:00.000+03:00",
+        "podInd": "ETA",
+        "delInd": "ETA"
+      },
+      "agreedEta": {
+        "etaLocation": "POD",
+        "etaDate": "2026-09-09T12:00:00.000+03:00"
+      },
+      "podFlag": {
+        "flag": "DELAY",
+        "prevEta": "2026-09-09T12:00:00.000+03:00",
+        "newEta": "2026-09-13T21:30:00.000+03:00"
+      },
+      "unitActivities": {
+        "unitActivitiesItem": [
+          {
+            "activityCode": "OCLE",
+            "activityDesc": "Empty container dispatched from Port of Loading to Customer",
+            "activityDateTz": "2026-07-31T09:13:00-04:00",
+            "activityGroup": "3",
+            "placeFrom": "USSAV",
+            "placeFromDesc": "SAVANNAH (GA)",
+            "countryFromCode": "US",
+            "countryFromName": "U.S.A.",
+            "placeTo": "USSAV",
+            "placeToDesc": "SAVANNAH (GA)",
+            "countryToCode": "US",
+            "countryToName": "U.S.A.",
+            "vessel": "ZO4",
+            "vesselName": "ZIM OPAL",
+            "voyage": "11",
+            "leg": "W",
+            "cargoType": "DV20"
+          },
+          {
+            "activityCode": "CNT_VESSEL_DEPARTURE",
+            "activityDesc": "Vessel departure from Port of Loading to Port of Discharge",
+            "activityDateTz": "2026-08-03T23:17:00+03:00",
+            "placeFrom": "USSAV",
+            "placeFromDesc": "SAVANNAH (GA)",
+            "countryFromCode": "US",
+            "countryFromName": "U.S.A.",
+            "vessel": "ZO4",
+            "vesselName": "ZIM OPAL",
+            "voyage": "11",
+            "leg": "W"
+          },
+          {
+            "activityCode": "IEXF",
+            "activityDesc": "Export truck arrival from Customer to Port of Loading",
+            "activityDateTz": "2026-08-04T07:34:00-04:00",
+            "activityGroup": "1",
+            "placeFrom": "USSAV",
+            "placeFromDesc": "SAVANNAH (GA)",
+            "countryFromCode": "US",
+            "countryFromName": "U.S.A.",
+            "vessel": "ZO4",
+            "vesselName": "ZIM OPAL",
+            "voyage": "11",
+            "leg": "W",
+            "cargoType": "DV20"
+          },
+          {
+            "activityCode": "LODF",
+            "activityDesc": "Container was loaded at Port of Loading to Port of Discharge",
+            "activityDateTz": "2026-08-13T10:10:00-04:00",
+            "activityGroup": "2",
+            "placeFrom": "USSAV",
+            "placeFromDesc": "SAVANNAH (GA)",
+            "countryFromCode": "US",
+            "countryFromName": "U.S.A.",
+            "placeTo": "CNSNH",
+            "placeToDesc": "SHANGHAI (SH)",
+            "countryToCode": "CN",
+            "countryToName": "CHINA. PEOPLE'S REPUBLIC",
+            "vessel": "ZO4",
+            "vesselName": "ZIM OPAL",
+            "voyage": "11",
+            "leg": "W",
+            "cargoType": "DV20"
+          }
+        ]
+      },
+      "result": {
+        "returnCode": "1",
+        "returnMessage": "SUCCESS"
+      }
+    }
+  ],
+  "consgListItem": [],
+  "carriers": [
+    {
+      "contentTypeKey": "",
+      "key": "",
+      "udi": "",
+      "carrier": "GSL",
+      "code": "-20003",
+      "link": "https://www.gslltd.com.hk/"
+    },
+    {
+      "contentTypeKey": "",
+      "key": "",
+      "udi": "",
+      "carrier": "LNL",
+      "code": "-20004",
+      "link": "https://www.lnl.com.hk/"
+    },
+    {
+      "contentTypeKey": "",
+      "key": "",
+      "udi": "",
+      "carrier": "SETH",
+      "code": "-20005",
+      "link": "https://www.sethshipping.com/"
+    },
+    {
+      "contentTypeKey": "",
+      "key": "",
+      "udi": "",
+      "carrier": "ZIM",
+      "code": "-20002",
+      "link": "https://www.zim.com/"
+    }
+  ],
+  "isPrivateInfo": true,
+  "isServerTimeOut": false,
+  "isSuccess": true,
+  "tracingNotification": true,
+  "scheduleByVesselUrl": "/schedules/schedule-by-vessel",
+  "myZimDomain": "https://my.zim.com"
+}

@@ -1,0 +1,187 @@
+{
+  "IsSuccess": true,
+  "Data": {
+    "TrackingType": "Bill Of Lading",
+    "TrackingTitle": "提单：",
+    "TrackingNumber": "MEDUXX000000",
+    "CurrentDate": "06/10/2026",
+    "PriceCalculationLabel": "* 价格计算日期仅供参考。请联系您当地的 MSC 办事处核实此信息。",
+    "TrackingResultsLabel": "MSC 在中欧标准时间 [日期] [小时] 提供的货物追踪结果",
+    "BillOfLadings": [
+      {
+        "BillOfLadingNumber": "MEDUXX000000",
+        "NumberOfContainers": 1,
+        "GeneralTrackingInfo": {
+          "ShippedFrom": "LE HAVRE, FR",
+          "ShippedTo": "SHANGHAI, CN",
+          "PortOfLoad": "LE HAVRE, FR",
+          "PortOfDischarge": "SHANGHAI, CN",
+          "Transshipments": [],
+          "PriceCalculationDate": "15/07/2026",
+          "FinalPodEtaDate": ""
+        },
+        "ContainersInfo": [
+          {
+            "Events": [
+              {
+                "Order": 5,
+                "Date": "24/09/2026",
+                "Location": "SHANGHAI, CN",
+                "UnLocationCode": "CNSHA",
+                "Description": "Import Discharged from Vessel",
+                "Detail": [
+                  "MSC SONIA",
+                  "QB636W"
+                ],
+                "EquipmentHandling": {
+                  "Bic": null,
+                  "CodeType": null,
+                  "Code": "",
+                  "Name": "SHANGHAI GUANDONG INTERNATIONAL CONTAINER TERMINAL CO.,LTD",
+                  "Smdg": "SGICT"
+                },
+                "Vessel": {
+                  "IMO": "9404663",
+                  "Built": "2010",
+                  "Flag": "PA",
+                  "FlagName": "PANAMA"
+                },
+                "IntermediaryPortCalls": null
+              },
+              {
+                "Order": 4,
+                "Date": "04/09/2026",
+                "Location": "SINGAPORE, SG",
+                "UnLocationCode": "SGSIN",
+                "Description": "Full Transshipment Loaded",
+                "Detail": [
+                  "MSC SONIA",
+                  "QX630E"
+                ],
+                "EquipmentHandling": {
+                  "Bic": null,
+                  "CodeType": null,
+                  "Code": "",
+                  "Name": "TUAS TERMINAL",
+                  "Smdg": "PSATUA"
+                },
+                "Vessel": {
+                  "IMO": "9404663",
+                  "Built": "2010",
+                  "Flag": "PA",
+                  "FlagName": "PANAMA"
+                },
+                "IntermediaryPortCalls": null
+              },
+              {
+                "Order": 3,
+                "Date": "31/08/2026",
+                "Location": "SINGAPORE, SG",
+                "UnLocationCode": "SGSIN",
+                "Description": "Full Transshipment Discharged",
+                "Detail": [
+                  "MSC MARGRIT XIII",
+                  "GL627E"
+                ],
+                "EquipmentHandling": {
+                  "Bic": null,
+                  "CodeType": null,
+                  "Code": "",
+                  "Name": "TUAS TERMINAL",
+                  "Smdg": "PSATUA"
+                },
+                "Vessel": {
+                  "IMO": "9465318",
+                  "Built": "2012",
+                  "Flag": "PT",
+                  "FlagName": "PORTUGAL"
+                },
+                "IntermediaryPortCalls": null
+              },
+              {
+                "Order": 2,
+                "Date": "18/07/2026",
+                "Location": "LE HAVRE, FR",
+                "UnLocationCode": "FRLEH",
+                "Description": "Export Loaded on Vessel",
+                "Detail": [
+                  "MSC MARGRIT XIII",
+                  "GL627E"
+                ],
+                "EquipmentHandling": {
+                  "Bic": null,
+                  "CodeType": null,
+                  "Code": "",
+                  "Name": "TN MSC",
+                  "Smdg": "TMS"
+                },
+                "Vessel": {
+                  "IMO": "9465318",
+                  "Built": "2012",
+                  "Flag": "PT",
+                  "FlagName": "PORTUGAL"
+                },
+                "IntermediaryPortCalls": null
+              },
+              {
+                "Order": 1,
+                "Date": "17/07/2026",
+                "Location": "LE HAVRE, FR",
+                "UnLocationCode": "FRLEH",
+                "Description": "Export received at CY",
+                "Detail": [
+                  "LADEN"
+                ],
+                "EquipmentHandling": {
+                  "Bic": null,
+                  "CodeType": null,
+                  "Code": "",
+                  "Name": "TN MSC",
+                  "Smdg": "TMS"
+                },
+                "Vessel": {
+                  "IMO": "",
+                  "Built": "",
+                  "Flag": "",
+                  "FlagName": ""
+                },
+                "IntermediaryPortCalls": null
+              },
+              {
+                "Order": 0,
+                "Date": "16/07/2026",
+                "Location": "LE HAVRE, FR",
+                "UnLocationCode": "FRLEH",
+                "Description": "Empty to Shipper",
+                "Detail": [
+                  "EMPTY"
+                ],
+                "EquipmentHandling": {
+                  "Bic": "FRLEHRINE",
+                  "CodeType": null,
+                  "Code": "",
+                  "Name": "MEDREPAIR",
+                  "Smdg": null
+                },
+                "Vessel": {
+                  "IMO": "",
+                  "Built": "",
+                  "Flag": "",
+                  "FlagName": ""
+                },
+                "IntermediaryPortCalls": null
+              }
+            ],
+            "Delivered": false,
+            "ContainerNumber": "MSDU0000001",
+            "PodEtaDate": "",
+            "ContainerType": "20' DRY VAN",
+            "LatestMove": "SHANGHAI, CN"
+          }
+        ],
+        "Delivered": false
+      }
+    ],
+    "ShowSubscriptionBanner": true
+  }
+}

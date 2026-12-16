@@ -1,0 +1,11 @@
+{
+  "nextVoyage": 0,
+  "previousVoyage": 0,
+  "isSuccess": false,
+  "message": "common.Error",
+  "direction": false,
+  "vesselNameTitle": "",
+  "items": [],
+  "vesselCoordinates": [],
+  "availableVoyageNumbers": []
+}

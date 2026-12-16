@@ -1,0 +1,3195 @@
+{
+  "nextVoyage": 12,
+  "previousVoyage": 0,
+  "isSuccess": true,
+  "vesselName": "ZIM OPAL",
+  "vesselCode": "ZO4",
+  "voyageNo": 11,
+  "currentVoyageNo": 11,
+  "direction": true,
+  "lloyd": 9967988,
+  "flag": "SG",
+  "built": "2023",
+  "call": "9V6896",
+  "countryName": "Singapore",
+  "lineCode": "ZCP",
+  "lineName": "Zim Container Service Pacific",
+  "lineLink": "/schedules/schedule-by-line?trade=1&line=ZCP",
+  "portUrl": "/schedules/schedule-by-port",
+  "vesselNameTitle": "Zim Opal",
+  "schedulesStickyBarItems": {
+    "stickyBarItems": {
+      "requestQuote": {
+        "name": "Request Quote",
+        "icon": "/assets/ooqehgwp/ico-tag-white.svg",
+        "iconHover": "/assets/heafxtsd/ico-tag-blue.svg",
+        "url": "/digital-solutions/quote-options",
+        "order": 3,
+        "isActive": true,
+        "showCards": true,
+        "pageType": "requestQuote"
+      },
+      "dropDownButtons": [
+        {
+          "name": "Book by contract",
+          "icon": "/assets/dpkmenlo/booking-toolbar-white.svg",
+          "iconHover": "/assets/2rpi4u5y/booking-toolbar.svg",
+          "url": "https://my.zim.com/app/booking/contract",
+          "order": 2,
+          "isActive": true,
+          "showCards": true,
+          "pageType": "eZim"
+        },
+        {
+          "name": "Spot bookings",
+          "icon": "/assets/4hlhaqgg/ezquote-toolbar-white.svg",
+          "iconHover": "/assets/cw4pcbje/ezquote-toolbar.svg",
+          "url": "https://my.zim.com/app/booking/spot",
+          "order": 5,
+          "isActive": true,
+          "showCards": true,
+          "pageType": "eZimQuote"
+        }
+      ],
+      "dropDownName": "scheduleByPort.BookSi"
+    },
+    "scheduleByVesselUrl": "/schedules/schedule-by-vessel",
+    "scheduleByLineUrl": "/schedules/schedule-by-line"
+  },
+  "items": [
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "QINGDAO (SD)",
+      "callSign": "9V6896",
+      "docClosingDate": "2026-06-20T21:12:00+00:00",
+      "containerClosingDate": "2026-06-22T21:12:00+00:00",
+      "lloydNo": 9967988,
+      "direction": "E",
+      "depotName": "QINGDAOPORT (GROUP)C",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "vgmClosingDate": "2026-06-20T21:12:00+00:00",
+      "operatedBy": "ZIM",
+      "portCode": "CNQIN",
+      "previousVoyage": "",
+      "arrivalDate": "2026-06-23T21:12:00+08:00",
+      "nextVoyage": "12",
+      "depotCode": "TQP",
+      "departDate": "2026-06-25T09:00:00+08:00",
+      "vesselCountryName": "Singapore",
+      "firstGateInDate": "2026-06-20T21:12:00+00:00",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-06-25T07:26:00+08:00",
+      "arrivalBerthDate": "2026-06-24T06:15:00+08:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "NINGBO (ZJ)",
+      "callSign": "9V6896",
+      "lloydNo": 9967988,
+      "direction": "E",
+      "depotName": "NINGBO BEILUN THIRD CONTAINER TERMINAL",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "CNNGB",
+      "previousVoyage": "",
+      "arrivalDate": "2026-06-26T20:00:00+08:00",
+      "nextVoyage": "12",
+      "depotCode": "TYN",
+      "departDate": "2026-06-29T17:30:00+08:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-06-29T15:12:00+08:00",
+      "arrivalBerthDate": "2026-06-28T11:00:00+08:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "SHANGHAI (SH)",
+      "callSign": "9V6896",
+      "lloydNo": 9967988,
+      "direction": "E",
+      "depotName": "SHANGHAI SHANGDONG INTL CONTAINER TERMIN",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "CNSNH",
+      "previousVoyage": "",
+      "arrivalDate": "2026-06-30T00:01:00+08:00",
+      "nextVoyage": "12",
+      "depotCode": "TSH",
+      "departDate": "2026-07-07T20:00:00+08:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-07-07T18:10:00+08:00",
+      "arrivalBerthDate": "2026-07-06T17:25:00+08:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "PUSAN",
+      "callSign": "9V6896",
+      "docClosingDate": "2026-06-25T12:00:00+00:00",
+      "containerClosingDate": "2026-07-12T01:00:00+00:00",
+      "lloydNo": 9967988,
+      "direction": "E",
+      "depotName": "BUSAN CONT TML (BCT)",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "vgmClosingDate": "2026-07-11T09:00:00+00:00",
+      "usDocClosingDate": "2026-07-09T21:00:00+00:00",
+      "operatedBy": "ZIM",
+      "portCode": "KRPUS",
+      "previousVoyage": "",
+      "arrivalDate": "2026-07-10T18:00:00+09:00",
+      "nextVoyage": "12",
+      "depotCode": "TBC",
+      "departDate": "2026-07-12T09:00:00+09:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-07-12T07:42:00+09:00",
+      "arrivalBerthDate": "2026-07-10T22:20:00+09:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "PANAMA CANAL.",
+      "callSign": "9V6896",
+      "lloydNo": 9967988,
+      "direction": "E",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "PAPAN",
+      "previousVoyage": "",
+      "arrivalDate": "2026-07-30T06:12:00-05:00",
+      "nextVoyage": "12",
+      "departDate": "2026-08-02T15:00:00-05:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-08-02T13:50:00-05:00",
+      "arrivalBerthDate": "2026-08-02T05:00:00-05:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "amsClosingDate": "2026-07-27T10:00:00+00:00",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "CARTAGENA",
+      "callSign": "9V6896",
+      "docClosingDate": "2026-07-27T10:00:00+00:00",
+      "lloydNo": 9967988,
+      "direction": "E",
+      "depotName": "SOCIEDAD PORTUARIA REGIONAL DE CARTAGENA",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "COCRT",
+      "previousVoyage": "",
+      "arrivalDate": "2026-08-03T05:42:00-05:00",
+      "nextVoyage": "12",
+      "depotCode": "TBQ",
+      "departDate": "2026-08-04T22:18:00-05:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-08-04T21:00:00-05:00",
+      "arrivalBerthDate": "2026-08-03T23:24:00-05:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "CHARLESTON (SC)",
+      "callSign": "9V6896",
+      "reeferEntryPortCutOffDate": "2026-07-29T00:00:00+00:00",
+      "docClosingDate": "2026-08-04T12:00:00+00:00",
+      "containerClosingDate": "2026-08-04T16:00:00+00:00",
+      "lloydNo": 9967988,
+      "direction": "W",
+      "depotName": "CHARLESTON - WANDO TERMINAL",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "USCHS",
+      "previousVoyage": "",
+      "arrivalDate": "2026-08-08T21:30:00-05:00",
+      "nextVoyage": "12",
+      "hazardousDocsCutOff": "2026-08-03T12:00:00+00:00",
+      "depotCode": "TCE",
+      "departDate": "2026-08-09T21:00:00-05:00",
+      "vesselCountryName": "Singapore",
+      "firstGateInDate": "2026-07-29T00:00:00+00:00",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-08-09T18:00:00-05:00",
+      "arrivalBerthDate": "2026-08-08T21:30:00-05:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "SAVANNAH (GA)",
+      "callSign": "9V6896",
+      "reeferEntryPortCutOffDate": "2026-08-03T00:00:00+00:00",
+      "docClosingDate": "2026-08-07T12:00:00+00:00",
+      "containerClosingDate": "2026-08-07T16:00:00+00:00",
+      "lloydNo": 9967988,
+      "direction": "W",
+      "depotName": "SAVANNAH - GARDEN CITY TERMINAL",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "USSAV",
+      "previousVoyage": "",
+      "arrivalDate": "2026-08-09T21:30:00-05:00",
+      "nextVoyage": "12",
+      "hazardousDocsCutOff": "2026-08-06T12:00:00+00:00",
+      "depotCode": "TGC",
+      "departDate": "2026-08-14T05:00:00-05:00",
+      "vesselCountryName": "Singapore",
+      "firstGateInDate": "2026-08-03T00:00:00+00:00",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-08-14T01:00:00-05:00",
+      "arrivalBerthDate": "2026-08-12T09:18:00-05:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "JACKSONVILLE (FL)",
+      "callSign": "9V6896",
+      "reeferEntryPortCutOffDate": "2026-08-05T00:00:00+00:00",
+      "docClosingDate": "2026-08-12T12:00:00+00:00",
+      "containerClosingDate": "2026-08-12T16:00:00+00:00",
+      "lloydNo": 9967988,
+      "direction": "W",
+      "depotName": "Blount Island Marine Terminal",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "USJAX",
+      "previousVoyage": "",
+      "arrivalDate": "2026-08-14T14:06:00-05:00",
+      "nextVoyage": "12",
+      "hazardousDocsCutOff": "2026-08-11T12:00:00+00:00",
+      "depotCode": "TSS",
+      "departDate": "2026-08-15T21:30:00-05:00",
+      "vesselCountryName": "Singapore",
+      "firstGateInDate": "2026-08-05T00:00:00+00:00",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-08-15T19:36:00-05:00",
+      "arrivalBerthDate": "2026-08-14T16:48:00-05:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "KINGSTON",
+      "callSign": "9V6896",
+      "lloydNo": 9967988,
+      "direction": "W",
+      "depotName": "KINGSTON FREEPORT TERMINAL LTD (KFTL)",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "JMKST",
+      "previousVoyage": "",
+      "arrivalDate": "2026-08-18T09:30:00-05:00",
+      "nextVoyage": "12",
+      "depotCode": "TKI",
+      "departDate": "2026-08-19T20:00:00-05:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-08-19T18:00:00-05:00",
+      "arrivalBerthDate": "2026-08-18T11:42:00-05:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "PANAMA CANAL.",
+      "callSign": "9V6896",
+      "lloydNo": 9967988,
+      "direction": "W",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "PAPAN",
+      "previousVoyage": "",
+      "arrivalDate": "2026-08-21T05:54:00-05:00",
+      "nextVoyage": "12",
+      "departDate": "2026-08-22T18:30:00-05:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-08-22T17:54:00-05:00",
+      "arrivalBerthDate": "2026-08-21T22:00:00-05:00"
+    },
+    {
+      "vesselBuildYear": "2023",
+      "vesselCountryCode": "SG",
+      "line": "ZCP",
+      "voyageNum": 11,
+      "portName": "QINGDAO (SD)",
+      "callSign": "9V6896",
+      "lloydNo": 9967988,
+      "direction": "W",
+      "depotName": "QINGDAOPORT (GROUP)C",
+      "lineDescription": "Zim Container Service Pacific",
+      "showTime": "N",
+      "operatedBy": "ZIM",
+      "portCode": "CNQIN",
+      "previousVoyage": "",
+      "arrivalDate": "2026-09-10T14:48:00+08:00",
+      "nextVoyage": "12",
+      "depotCode": "TQP",
+      "departDate": "2026-09-12T09:42:00+08:00",
+      "vesselCountryName": "Singapore",
+      "tradeId": 1,
+      "vesselName": "ZIM OPAL",
+      "departureBerthDate": "2026-09-12T08:40:00+08:00",
+      "arrivalBerthDate": "2026-09-11T09:57:00+08:00"
+    }
+  ],
+  "vesselCoordinates": [
+    {
+      "latitude": 36.00235,
+      "longitude": 120.21295,
+      "drawingOrder": "1",
+      "portName": "Qingdao (Sd)",
+      "portCode": "CNQIN",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 36.02616,
+      "longitude": 120.24274,
+      "drawingOrder": "2",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 36.02902,
+      "longitude": 120.28637,
+      "drawingOrder": "3",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 36.01153,
+      "longitude": 120.32963,
+      "drawingOrder": "4",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.92082,
+      "longitude": 120.3616,
+      "drawingOrder": "5",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.72188,
+      "longitude": 123.05994,
+      "drawingOrder": "6",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.17255,
+      "longitude": 122.99951,
+      "drawingOrder": "7",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.83938,
+      "longitude": 122.62587,
+      "drawingOrder": "8",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.73569,
+      "longitude": 122.41439,
+      "drawingOrder": "9",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.75909,
+      "longitude": 122.31152,
+      "drawingOrder": "10",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.78114,
+      "longitude": 122.27186,
+      "drawingOrder": "11",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.80842,
+      "longitude": 122.23879,
+      "drawingOrder": "12",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.83507,
+      "longitude": 122.21595,
+      "drawingOrder": "13",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.89831,
+      "longitude": 122.18025,
+      "drawingOrder": "14",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.92628,
+      "longitude": 122.15484,
+      "drawingOrder": "15",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.92911,
+      "longitude": 122.11536,
+      "drawingOrder": "16",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.90556,
+      "longitude": 122.06912,
+      "drawingOrder": "17",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.89306,
+      "longitude": 122.05092,
+      "drawingOrder": "18",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.89261,
+      "longitude": 122.0468,
+      "drawingOrder": "19",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.89336,
+      "longitude": 122.04423,
+      "drawingOrder": "20",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.9801,
+      "longitude": 121.98165,
+      "drawingOrder": "1",
+      "portName": "Ningbo (Zj)",
+      "portCode": "CNNGB",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.05994,
+      "longitude": 121.9221,
+      "drawingOrder": "2",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.11052,
+      "longitude": 121.88949,
+      "drawingOrder": "3",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.30062,
+      "longitude": 121.81814,
+      "drawingOrder": "4",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.36119,
+      "longitude": 121.8205,
+      "drawingOrder": "5",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.53743,
+      "longitude": 122.1673,
+      "drawingOrder": "6",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.5952,
+      "longitude": 122.20655,
+      "drawingOrder": "7",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.80428,
+      "longitude": 122.29751,
+      "drawingOrder": "8",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.92814,
+      "longitude": 122.26405,
+      "drawingOrder": "9",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.03815,
+      "longitude": 122.19775,
+      "drawingOrder": "10",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.1038,
+      "longitude": 121.95957,
+      "drawingOrder": "11",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.27509,
+      "longitude": 121.7525,
+      "drawingOrder": "12",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.32567,
+      "longitude": 121.70105,
+      "drawingOrder": "13",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.37036,
+      "longitude": 121.62663,
+      "drawingOrder": "14",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.39577,
+      "longitude": 121.57201,
+      "drawingOrder": "15",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.39594,
+      "longitude": 121.51415,
+      "drawingOrder": "16",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.37447,
+      "longitude": 121.49912,
+      "drawingOrder": "17",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.35871,
+      "longitude": 121.50233,
+      "drawingOrder": "18",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.33474,
+      "longitude": 121.55473,
+      "drawingOrder": "19",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.27833,
+      "longitude": 121.56488,
+      "drawingOrder": "20",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.26471,
+      "longitude": 121.55188,
+      "drawingOrder": "21",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.61242,
+      "longitude": 122.07299,
+      "drawingOrder": "1",
+      "portName": "Shanghai (Sh)",
+      "portCode": "CNSNH",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.59498,
+      "longitude": 122.09779,
+      "drawingOrder": "2",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.57104,
+      "longitude": 122.14895,
+      "drawingOrder": "3",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.56047,
+      "longitude": 122.33791,
+      "drawingOrder": "4",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.48061,
+      "longitude": 122.58854,
+      "drawingOrder": "5",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.36293,
+      "longitude": 122.85103,
+      "drawingOrder": "6",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.32856,
+      "longitude": 123.23418,
+      "drawingOrder": "7",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 33.24747,
+      "longitude": 127.04231,
+      "drawingOrder": "8",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 34.51514,
+      "longitude": 128.76329,
+      "drawingOrder": "9",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 34.82819,
+      "longitude": 128.79927,
+      "drawingOrder": "10",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 34.95435,
+      "longitude": 128.81026,
+      "drawingOrder": "11",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.01523,
+      "longitude": 128.78977,
+      "drawingOrder": "12",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.04236,
+      "longitude": 128.77724,
+      "drawingOrder": "13",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.05444,
+      "longitude": 128.78325,
+      "drawingOrder": "14",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.06284,
+      "longitude": 128.78305,
+      "drawingOrder": "15",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.06685,
+      "longitude": 128.7939,
+      "drawingOrder": "16",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.07688,
+      "longitude": 128.80655,
+      "drawingOrder": "17",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.07695,
+      "longitude": 128.80745,
+      "drawingOrder": "18",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.10165,
+      "longitude": 129.06891,
+      "drawingOrder": "1",
+      "portName": "Pusan",
+      "portCode": "KRPUS",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.07765,
+      "longitude": 129.11301,
+      "drawingOrder": "2",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.08492,
+      "longitude": 129.14351,
+      "drawingOrder": "3",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.12227,
+      "longitude": 129.23584,
+      "drawingOrder": "4",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.32018,
+      "longitude": 129.52179,
+      "drawingOrder": "5",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 35.34596,
+      "longitude": 129.55319,
+      "drawingOrder": "6",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 38.3326,
+      "longitude": 134.89011,
+      "drawingOrder": "7",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 41.31924,
+      "longitude": 140.22702,
+      "drawingOrder": "8",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 41.62935,
+      "longitude": 140.91687,
+      "drawingOrder": "9",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 41.83046,
+      "longitude": 143.3163,
+      "drawingOrder": "10",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 42.45388,
+      "longitude": 145.07793,
+      "drawingOrder": "11",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 43.0498,
+      "longitude": 146.87419,
+      "drawingOrder": "12",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 43.61707,
+      "longitude": 148.70483,
+      "drawingOrder": "13",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 44.15459,
+      "longitude": 150.56943,
+      "drawingOrder": "14",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 44.66124,
+      "longitude": 152.4673,
+      "drawingOrder": "15",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 45.13591,
+      "longitude": 154.39757,
+      "drawingOrder": "16",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 45.57754,
+      "longitude": 156.35909,
+      "drawingOrder": "17",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 45.98508,
+      "longitude": 158.35049,
+      "drawingOrder": "18",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 46.35754,
+      "longitude": 160.37015,
+      "drawingOrder": "19",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 46.69396,
+      "longitude": 162.41617,
+      "drawingOrder": "20",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 46.99348,
+      "longitude": 164.48642,
+      "drawingOrder": "21",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.25528,
+      "longitude": 166.57854,
+      "drawingOrder": "22",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.47865,
+      "longitude": 168.6899,
+      "drawingOrder": "23",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.66294,
+      "longitude": 170.8177,
+      "drawingOrder": "24",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.80764,
+      "longitude": 172.95895,
+      "drawingOrder": "25",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.91231,
+      "longitude": 175.11052,
+      "drawingOrder": "26",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.97665,
+      "longitude": 177.26912,
+      "drawingOrder": "27",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 48.00048,
+      "longitude": 179.4314,
+      "drawingOrder": "28",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 48,
+      "longitude": 179.99989,
+      "drawingOrder": "29",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 48,
+      "longitude": -179.99989,
+      "drawingOrder": "30",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 48.00234,
+      "longitude": -177.83679,
+      "drawingOrder": "31",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.96409,
+      "longitude": -175.6752,
+      "drawingOrder": "32",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.88535,
+      "longitude": -173.51849,
+      "drawingOrder": "33",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.76638,
+      "longitude": -171.36999,
+      "drawingOrder": "34",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.60752,
+      "longitude": -169.23294,
+      "drawingOrder": "35",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.40922,
+      "longitude": -167.11043,
+      "drawingOrder": "36",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 47.17207,
+      "longitude": -165.00539,
+      "drawingOrder": "37",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 46.89671,
+      "longitude": -162.92056,
+      "drawingOrder": "38",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 46.58391,
+      "longitude": -160.85847,
+      "drawingOrder": "39",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 46.23451,
+      "longitude": -158.82141,
+      "drawingOrder": "40",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 45.84939,
+      "longitude": -156.81143,
+      "drawingOrder": "41",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 45.42954,
+      "longitude": -154.83032,
+      "drawingOrder": "42",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 44.97596,
+      "longitude": -152.87964,
+      "drawingOrder": "43",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 44.4897,
+      "longitude": -150.96065,
+      "drawingOrder": "44",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 43.97186,
+      "longitude": -149.07442,
+      "drawingOrder": "45",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 43.42353,
+      "longitude": -147.22174,
+      "drawingOrder": "46",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 42.84584,
+      "longitude": -145.4032,
+      "drawingOrder": "47",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 42.23992,
+      "longitude": -143.61917,
+      "drawingOrder": "48",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 41.60689,
+      "longitude": -141.86983,
+      "drawingOrder": "49",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 40.94786,
+      "longitude": -140.15517,
+      "drawingOrder": "50",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 40.26393,
+      "longitude": -138.47502,
+      "drawingOrder": "51",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 39.55621,
+      "longitude": -136.82909,
+      "drawingOrder": "52",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 38.82574,
+      "longitude": -135.21692,
+      "drawingOrder": "53",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 38.07357,
+      "longitude": -133.63797,
+      "drawingOrder": "54",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 37.30071,
+      "longitude": -132.0916,
+      "drawingOrder": "55",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 37.28915,
+      "longitude": -132.06903,
+      "drawingOrder": "56",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 33.0087,
+      "longitude": -125.20115,
+      "drawingOrder": "57",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 28.72825,
+      "longitude": -118.33327,
+      "drawingOrder": "58",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 23.92017,
+      "longitude": -112.18858,
+      "drawingOrder": "59",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 21.05317,
+      "longitude": -108.07299,
+      "drawingOrder": "60",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 18.18618,
+      "longitude": -103.9574,
+      "drawingOrder": "61",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 14.87616,
+      "longitude": -97.01005,
+      "drawingOrder": "62",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 14.23663,
+      "longitude": -95.66862,
+      "drawingOrder": "63",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 13.58966,
+      "longitude": -94.33481,
+      "drawingOrder": "64",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 12.93563,
+      "longitude": -93.0083,
+      "drawingOrder": "65",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 12.27494,
+      "longitude": -91.68877,
+      "drawingOrder": "66",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 11.60796,
+      "longitude": -90.37587,
+      "drawingOrder": "67",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.93509,
+      "longitude": -89.06926,
+      "drawingOrder": "68",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.25668,
+      "longitude": -87.76859,
+      "drawingOrder": "69",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.57313,
+      "longitude": -86.47351,
+      "drawingOrder": "70",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 8.8848,
+      "longitude": -85.18365,
+      "drawingOrder": "71",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 8.19206,
+      "longitude": -83.89864,
+      "drawingOrder": "72",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 7.49526,
+      "longitude": -82.6181,
+      "drawingOrder": "73",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 7.07093,
+      "longitude": -81.84365,
+      "drawingOrder": "74",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 6.95611,
+      "longitude": -80.84154,
+      "drawingOrder": "75",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 6.95009,
+      "longitude": -80.23331,
+      "drawingOrder": "76",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 7.19332,
+      "longitude": -79.95065,
+      "drawingOrder": "77",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 7.76691,
+      "longitude": -79.52913,
+      "drawingOrder": "78",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 7.95496,
+      "longitude": -79.48752,
+      "drawingOrder": "79",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 8.75964,
+      "longitude": -79.48109,
+      "drawingOrder": "80",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 8.88715,
+      "longitude": -79.51952,
+      "drawingOrder": "81",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 8.95163,
+      "longitude": -79.57168,
+      "drawingOrder": "82",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 8.96155,
+      "longitude": -79.57312,
+      "drawingOrder": "83",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 8.98945,
+      "longitude": -79.58408,
+      "drawingOrder": "84",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.02147,
+      "longitude": -79.61742,
+      "drawingOrder": "85",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.03654,
+      "longitude": -79.64206,
+      "drawingOrder": "86",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.05807,
+      "longitude": -79.65791,
+      "drawingOrder": "87",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.07015,
+      "longitude": -79.67253,
+      "drawingOrder": "88",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.08761,
+      "longitude": -79.67972,
+      "drawingOrder": "89",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.1072,
+      "longitude": -79.69165,
+      "drawingOrder": "90",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.11576,
+      "longitude": -79.70813,
+      "drawingOrder": "91",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.12186,
+      "longitude": -79.7505,
+      "drawingOrder": "92",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.11225,
+      "longitude": -79.76988,
+      "drawingOrder": "93",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.12259,
+      "longitude": -79.80598,
+      "drawingOrder": "94",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.16197,
+      "longitude": -79.81409,
+      "drawingOrder": "95",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.18203,
+      "longitude": -79.84055,
+      "drawingOrder": "96",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.18298,
+      "longitude": -79.85011,
+      "drawingOrder": "97",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.17906,
+      "longitude": -79.86516,
+      "drawingOrder": "98",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.20042,
+      "longitude": -79.91946,
+      "drawingOrder": "99",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.21063,
+      "longitude": -79.92405,
+      "drawingOrder": "100",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.26668,
+      "longitude": -79.92387,
+      "drawingOrder": "101",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.26668,
+      "longitude": -79.92387,
+      "drawingOrder": "1",
+      "portName": "Panama Canal.",
+      "portCode": "PAPAN",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.2979,
+      "longitude": -79.9191,
+      "drawingOrder": "2",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.38869,
+      "longitude": -79.91897,
+      "drawingOrder": "3",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.42692,
+      "longitude": -79.89966,
+      "drawingOrder": "4",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.66161,
+      "longitude": -79.6601,
+      "drawingOrder": "5",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 9.72606,
+      "longitude": -79.27734,
+      "drawingOrder": "6",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.31538,
+      "longitude": -75.59222,
+      "drawingOrder": "7",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.31678,
+      "longitude": -75.55586,
+      "drawingOrder": "8",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.35264,
+      "longitude": -75.52832,
+      "drawingOrder": "9",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.39479,
+      "longitude": -75.54062,
+      "drawingOrder": "10",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.40502,
+      "longitude": -75.53797,
+      "drawingOrder": "11",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 10.41981,
+      "longitude": -75.66258,
+      "drawingOrder": "1",
+      "portName": "Cartagena",
+      "portCode": "COCRT",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 12.32807,
+      "longitude": -74.53623,
+      "drawingOrder": "2",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 13.95333,
+      "longitude": -71.8328,
+      "drawingOrder": "3",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 15.41908,
+      "longitude": -69.68983,
+      "drawingOrder": "4",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 17.00061,
+      "longitude": -68.78869,
+      "drawingOrder": "5",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 18.25284,
+      "longitude": -68.17176,
+      "drawingOrder": "6",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 19.55135,
+      "longitude": -68.12231,
+      "drawingOrder": "7",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 20.36154,
+      "longitude": -68.38606,
+      "drawingOrder": "8",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 23.69547,
+      "longitude": -69.84243,
+      "drawingOrder": "9",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 26.24343,
+      "longitude": -71.73264,
+      "drawingOrder": "10",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 29.19785,
+      "longitude": -73.84263,
+      "drawingOrder": "11",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 30.42121,
+      "longitude": -75.61162,
+      "drawingOrder": "12",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.19435,
+      "longitude": -76.6337,
+      "drawingOrder": "13",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.61608,
+      "longitude": -77.19417,
+      "drawingOrder": "14",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 31.96142,
+      "longitude": -77.95245,
+      "drawingOrder": "15",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.31474,
+      "longitude": -78.61182,
+      "drawingOrder": "16",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.51538,
+      "longitude": -79.17359,
+      "drawingOrder": "17",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.60889,
+      "longitude": -79.47373,
+      "drawingOrder": "18",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.70596,
+      "longitude": -79.74297,
+      "drawingOrder": "19",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.74012,
+      "longitude": -79.85363,
+      "drawingOrder": "20",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.7684,
+      "longitude": -79.8969,
+      "drawingOrder": "21",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.78745,
+      "longitude": -79.91751,
+      "drawingOrder": "22",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.81139,
+      "longitude": -79.9127,
+      "drawingOrder": "23",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.83486,
+      "longitude": -79.89203,
+      "drawingOrder": "24",
+      "roadDirection": 0
+    },
+    {
+      "latitude": 32.83486,
+      "longitude": -79.89203,
+      "drawingOrder": "1",
+      "portName": "Charleston (Sc)",
+      "portCode": "USCHS",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.83461,
+      "longitude": -79.89183,
+      "drawingOrder": "2",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.83288,
+      "longitude": -79.89355,
+      "drawingOrder": "3",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.82487,
+      "longitude": -79.90158,
+      "drawingOrder": "4",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.81433,
+      "longitude": -79.91068,
+      "drawingOrder": "5",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.80075,
+      "longitude": -79.9142,
+      "drawingOrder": "6",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.78423,
+      "longitude": -79.91497,
+      "drawingOrder": "7",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.77694,
+      "longitude": -79.90587,
+      "drawingOrder": "8",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.75447,
+      "longitude": -79.87058,
+      "drawingOrder": "9",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.7329,
+      "longitude": -79.85385,
+      "drawingOrder": "10",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.65445,
+      "longitude": -79.83217,
+      "drawingOrder": "11",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03321,
+      "longitude": -80.76478,
+      "drawingOrder": "12",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03599,
+      "longitude": -80.83732,
+      "drawingOrder": "13",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03468,
+      "longitude": -80.87886,
+      "drawingOrder": "14",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03679,
+      "longitude": -80.90581,
+      "drawingOrder": "15",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03803,
+      "longitude": -80.9192,
+      "drawingOrder": "16",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.0413,
+      "longitude": -80.92615,
+      "drawingOrder": "17",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.05761,
+      "longitude": -80.94294,
+      "drawingOrder": "18",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.06256,
+      "longitude": -80.94912,
+      "drawingOrder": "19",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07049,
+      "longitude": -80.9577,
+      "drawingOrder": "20",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07517,
+      "longitude": -80.97326,
+      "drawingOrder": "21",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07852,
+      "longitude": -80.98245,
+      "drawingOrder": "22",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08324,
+      "longitude": -80.98717,
+      "drawingOrder": "23",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.09393,
+      "longitude": -80.99358,
+      "drawingOrder": "24",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.10018,
+      "longitude": -81.0013,
+      "drawingOrder": "25",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.10076,
+      "longitude": -81.01031,
+      "drawingOrder": "26",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.09757,
+      "longitude": -81.01632,
+      "drawingOrder": "27",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.0908,
+      "longitude": -81.02207,
+      "drawingOrder": "28",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.0822,
+      "longitude": -81.04096,
+      "drawingOrder": "29",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08031,
+      "longitude": -81.0483,
+      "drawingOrder": "30",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08034,
+      "longitude": -81.05607,
+      "drawingOrder": "31",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08031,
+      "longitude": -81.06293,
+      "drawingOrder": "32",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07903,
+      "longitude": -81.07074,
+      "drawingOrder": "33",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07969,
+      "longitude": -81.07875,
+      "drawingOrder": "34",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08183,
+      "longitude": -81.08707,
+      "drawingOrder": "35",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08365,
+      "longitude": -81.09338,
+      "drawingOrder": "36",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08532,
+      "longitude": -81.09604,
+      "drawingOrder": "37",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.0894,
+      "longitude": -81.09946,
+      "drawingOrder": "38",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.10492,
+      "longitude": -81.11812,
+      "drawingOrder": "39",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.11266,
+      "longitude": -81.12413,
+      "drawingOrder": "40",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.11665,
+      "longitude": -81.12872,
+      "drawingOrder": "41",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.12069,
+      "longitude": -81.13355,
+      "drawingOrder": "42",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.12069,
+      "longitude": -81.13355,
+      "drawingOrder": "1",
+      "portName": "Savannah (Ga)",
+      "portCode": "USSAV",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.11667,
+      "longitude": -81.12952,
+      "drawingOrder": "3",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.11292,
+      "longitude": -81.12514,
+      "drawingOrder": "4",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.10762,
+      "longitude": -81.12059,
+      "drawingOrder": "5",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.09958,
+      "longitude": -81.11188,
+      "drawingOrder": "6",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.09522,
+      "longitude": -81.10592,
+      "drawingOrder": "7",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08798,
+      "longitude": -81.09845,
+      "drawingOrder": "8",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08475,
+      "longitude": -81.09506,
+      "drawingOrder": "9",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08315,
+      "longitude": -81.0909,
+      "drawingOrder": "10",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.0821,
+      "longitude": -81.08849,
+      "drawingOrder": "11",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08097,
+      "longitude": -81.08369,
+      "drawingOrder": "12",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08006,
+      "longitude": -81.08042,
+      "drawingOrder": "13",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07871,
+      "longitude": -81.07428,
+      "drawingOrder": "14",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07907,
+      "longitude": -81.06776,
+      "drawingOrder": "15",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08038,
+      "longitude": -81.06269,
+      "drawingOrder": "16",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08053,
+      "longitude": -81.05411,
+      "drawingOrder": "17",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08053,
+      "longitude": -81.0493,
+      "drawingOrder": "18",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.0814,
+      "longitude": -81.04363,
+      "drawingOrder": "19",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08423,
+      "longitude": -81.03376,
+      "drawingOrder": "20",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08879,
+      "longitude": -81.0236,
+      "drawingOrder": "21",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.09737,
+      "longitude": -81.01518,
+      "drawingOrder": "22",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.10028,
+      "longitude": -81.00797,
+      "drawingOrder": "23",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.0994,
+      "longitude": -81.0011,
+      "drawingOrder": "24",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.09475,
+      "longitude": -80.99527,
+      "drawingOrder": "25",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08676,
+      "longitude": -80.98977,
+      "drawingOrder": "26",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.08123,
+      "longitude": -80.98531,
+      "drawingOrder": "27",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07731,
+      "longitude": -80.97809,
+      "drawingOrder": "28",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07266,
+      "longitude": -80.9668,
+      "drawingOrder": "29",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.06917,
+      "longitude": -80.95667,
+      "drawingOrder": "30",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.06175,
+      "longitude": -80.94929,
+      "drawingOrder": "31",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.05521,
+      "longitude": -80.94053,
+      "drawingOrder": "32",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.04211,
+      "longitude": -80.92818,
+      "drawingOrder": "33",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03789,
+      "longitude": -80.92028,
+      "drawingOrder": "34",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03658,
+      "longitude": -80.90466,
+      "drawingOrder": "35",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03425,
+      "longitude": -80.88388,
+      "drawingOrder": "36",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.03309,
+      "longitude": -80.83889,
+      "drawingOrder": "37",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.02955,
+      "longitude": -80.80968,
+      "drawingOrder": "38",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 31.95447,
+      "longitude": -80.79594,
+      "drawingOrder": "39",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 31.63563,
+      "longitude": -80.995,
+      "drawingOrder": "40",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 31.25373,
+      "longitude": -81.15568,
+      "drawingOrder": "41",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.79002,
+      "longitude": -81.29436,
+      "drawingOrder": "42",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.50765,
+      "longitude": -81.30124,
+      "drawingOrder": "43",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.40867,
+      "longitude": -81.33205,
+      "drawingOrder": "44",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39694,
+      "longitude": -81.36063,
+      "drawingOrder": "45",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39804,
+      "longitude": -81.37486,
+      "drawingOrder": "46",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39915,
+      "longitude": -81.38851,
+      "drawingOrder": "47",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.4027,
+      "longitude": -81.41159,
+      "drawingOrder": "48",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.40218,
+      "longitude": -81.4225,
+      "drawingOrder": "49",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39737,
+      "longitude": -81.43177,
+      "drawingOrder": "50",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.3936,
+      "longitude": -81.43392,
+      "drawingOrder": "51",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.38352,
+      "longitude": -81.44095,
+      "drawingOrder": "52",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.38167,
+      "longitude": -81.4485,
+      "drawingOrder": "53",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.38175,
+      "longitude": -81.45864,
+      "drawingOrder": "54",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.3856,
+      "longitude": -81.46645,
+      "drawingOrder": "55",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39196,
+      "longitude": -81.47554,
+      "drawingOrder": "56",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39263,
+      "longitude": -81.4843,
+      "drawingOrder": "57",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.3915,
+      "longitude": -81.49262,
+      "drawingOrder": "58",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39091,
+      "longitude": -81.50241,
+      "drawingOrder": "59",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39478,
+      "longitude": -81.50679,
+      "drawingOrder": "60",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.40144,
+      "longitude": -81.5104,
+      "drawingOrder": "61",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.40617,
+      "longitude": -81.51538,
+      "drawingOrder": "62",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.41076,
+      "longitude": -81.52249,
+      "drawingOrder": "63",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.41372,
+      "longitude": -81.53073,
+      "drawingOrder": "64",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.41448,
+      "longitude": -81.53495,
+      "drawingOrder": "65",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.41285,
+      "longitude": -81.53684,
+      "drawingOrder": "66",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.41311,
+      "longitude": -81.53717,
+      "drawingOrder": "1",
+      "portName": "Jacksonville (Fl)",
+      "portCode": "USJAX",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.41193,
+      "longitude": -81.52591,
+      "drawingOrder": "3",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.4046,
+      "longitude": -81.51389,
+      "drawingOrder": "4",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.3946,
+      "longitude": -81.50788,
+      "drawingOrder": "5",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.3903,
+      "longitude": -81.50316,
+      "drawingOrder": "6",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.3906,
+      "longitude": -81.49303,
+      "drawingOrder": "7",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39171,
+      "longitude": -81.47749,
+      "drawingOrder": "8",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.38766,
+      "longitude": -81.46761,
+      "drawingOrder": "9",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.38126,
+      "longitude": -81.45542,
+      "drawingOrder": "10",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.38452,
+      "longitude": -81.43963,
+      "drawingOrder": "11",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.40052,
+      "longitude": -81.42898,
+      "drawingOrder": "12",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.4023,
+      "longitude": -81.41524,
+      "drawingOrder": "13",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.40053,
+      "longitude": -81.40624,
+      "drawingOrder": "14",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39904,
+      "longitude": -81.39414,
+      "drawingOrder": "15",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39899,
+      "longitude": -81.38243,
+      "drawingOrder": "16",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39653,
+      "longitude": -81.3623,
+      "drawingOrder": "17",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.39468,
+      "longitude": -81.34787,
+      "drawingOrder": "18",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.38722,
+      "longitude": -81.32368,
+      "drawingOrder": "19",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.36695,
+      "longitude": -81.29608,
+      "drawingOrder": "20",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.33847,
+      "longitude": -81.23473,
+      "drawingOrder": "21",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.26199,
+      "longitude": -81.13187,
+      "drawingOrder": "22",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.13134,
+      "longitude": -81.05494,
+      "drawingOrder": "23",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 29.4847,
+      "longitude": -80.69138,
+      "drawingOrder": "24",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 28.55382,
+      "longitude": -80.18404,
+      "drawingOrder": "25",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 27.87571,
+      "longitude": -79.95326,
+      "drawingOrder": "26",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 27.07055,
+      "longitude": -79.68385,
+      "drawingOrder": "27",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 26.57378,
+      "longitude": -79.63254,
+      "drawingOrder": "28",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 26.02465,
+      "longitude": -79.69186,
+      "drawingOrder": "29",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 25.42546,
+      "longitude": -79.66988,
+      "drawingOrder": "30",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 24.0053,
+      "longitude": -79.43428,
+      "drawingOrder": "31",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 21.45033,
+      "longitude": -75.76379,
+      "drawingOrder": "32",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 20.40296,
+      "longitude": -73.78568,
+      "drawingOrder": "33",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 19.51431,
+      "longitude": -74.31318,
+      "drawingOrder": "34",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 19.0231,
+      "longitude": -74.92126,
+      "drawingOrder": "35",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 18.33359,
+      "longitude": -75.61706,
+      "drawingOrder": "36",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.99713,
+      "longitude": -75.84102,
+      "drawingOrder": "37",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.73554,
+      "longitude": -76.08829,
+      "drawingOrder": "38",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.64054,
+      "longitude": -76.49224,
+      "drawingOrder": "39",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.73494,
+      "longitude": -76.65506,
+      "drawingOrder": "40",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.79034,
+      "longitude": -76.78693,
+      "drawingOrder": "41",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.83643,
+      "longitude": -76.8179,
+      "drawingOrder": "42",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.87043,
+      "longitude": -76.84675,
+      "drawingOrder": "43",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.9162,
+      "longitude": -76.8543,
+      "drawingOrder": "44",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.94497,
+      "longitude": -76.8543,
+      "drawingOrder": "45",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.95384,
+      "longitude": -76.8414,
+      "drawingOrder": "46",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.96348,
+      "longitude": -76.83109,
+      "drawingOrder": "47",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.97149,
+      "longitude": -76.82544,
+      "drawingOrder": "48",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.97504,
+      "longitude": -76.82639,
+      "drawingOrder": "49",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.97794,
+      "longitude": -76.82962,
+      "drawingOrder": "50",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.98045,
+      "longitude": -76.8324,
+      "drawingOrder": "1",
+      "portName": "Kingston",
+      "portCode": "JMKST",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.97567,
+      "longitude": -76.82518,
+      "drawingOrder": "2",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.94526,
+      "longitude": -76.85697,
+      "drawingOrder": "3",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.93121,
+      "longitude": -76.8604,
+      "drawingOrder": "4",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.88727,
+      "longitude": -76.858,
+      "drawingOrder": "5",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.69911,
+      "longitude": -76.91639,
+      "drawingOrder": "6",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.39675,
+      "longitude": -79.93539,
+      "drawingOrder": "7",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.32019,
+      "longitude": -79.92165,
+      "drawingOrder": "8",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.30869,
+      "longitude": -79.9198,
+      "drawingOrder": "9",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.29878,
+      "longitude": -79.92005,
+      "drawingOrder": "10",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.2796,
+      "longitude": -79.92247,
+      "drawingOrder": "11",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.26598,
+      "longitude": -79.92422,
+      "drawingOrder": "12",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.26355,
+      "longitude": -79.92486,
+      "drawingOrder": "13",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.222,
+      "longitude": -79.92586,
+      "drawingOrder": "14",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.2053,
+      "longitude": -79.92443,
+      "drawingOrder": "15",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.18522,
+      "longitude": -79.88332,
+      "drawingOrder": "16",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.18112,
+      "longitude": -79.8629,
+      "drawingOrder": "17",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.1829,
+      "longitude": -79.8526,
+      "drawingOrder": "18",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.18239,
+      "longitude": -79.84316,
+      "drawingOrder": "19",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.17695,
+      "longitude": -79.83387,
+      "drawingOrder": "20",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.1763,
+      "longitude": -79.82696,
+      "drawingOrder": "21",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.17478,
+      "longitude": -79.81795,
+      "drawingOrder": "22",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.16783,
+      "longitude": -79.80954,
+      "drawingOrder": "23",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.15676,
+      "longitude": -79.80891,
+      "drawingOrder": "24",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.14574,
+      "longitude": -79.81097,
+      "drawingOrder": "25",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.13583,
+      "longitude": -79.8102,
+      "drawingOrder": "26",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.12576,
+      "longitude": -79.80717,
+      "drawingOrder": "27",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.1166,
+      "longitude": -79.79489,
+      "drawingOrder": "28",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11449,
+      "longitude": -79.78228,
+      "drawingOrder": "29",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11353,
+      "longitude": -79.77261,
+      "drawingOrder": "30",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11625,
+      "longitude": -79.76167,
+      "drawingOrder": "31",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.12069,
+      "longitude": -79.75307,
+      "drawingOrder": "32",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.12035,
+      "longitude": -79.74127,
+      "drawingOrder": "33",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11737,
+      "longitude": -79.7237,
+      "drawingOrder": "34",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11519,
+      "longitude": -79.71021,
+      "drawingOrder": "35",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11006,
+      "longitude": -79.69673,
+      "drawingOrder": "36",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.10654,
+      "longitude": -79.69111,
+      "drawingOrder": "37",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.09196,
+      "longitude": -79.68274,
+      "drawingOrder": "38",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.07094,
+      "longitude": -79.67287,
+      "drawingOrder": "39",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.06589,
+      "longitude": -79.66916,
+      "drawingOrder": "40",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.05755,
+      "longitude": -79.65867,
+      "drawingOrder": "41",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.04129,
+      "longitude": -79.64637,
+      "drawingOrder": "42",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.03692,
+      "longitude": -79.64221,
+      "drawingOrder": "43",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.03222,
+      "longitude": -79.63603,
+      "drawingOrder": "44",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.02392,
+      "longitude": -79.62375,
+      "drawingOrder": "45",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.02019,
+      "longitude": -79.61723,
+      "drawingOrder": "46",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.01229,
+      "longitude": -79.60826,
+      "drawingOrder": "47",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.00267,
+      "longitude": -79.59856,
+      "drawingOrder": "48",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.99977,
+      "longitude": -79.59507,
+      "drawingOrder": "49",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.99153,
+      "longitude": -79.58698,
+      "drawingOrder": "50",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.98681,
+      "longitude": -79.5831,
+      "drawingOrder": "51",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.97558,
+      "longitude": -79.57937,
+      "drawingOrder": "52",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.9631,
+      "longitude": -79.57417,
+      "drawingOrder": "53",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.9477,
+      "longitude": -79.5685,
+      "drawingOrder": "54",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.93583,
+      "longitude": -79.55889,
+      "drawingOrder": "55",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.88333,
+      "longitude": -79.55,
+      "drawingOrder": "56",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.26668,
+      "longitude": -79.92387,
+      "drawingOrder": "1",
+      "portName": "Panama Canal.",
+      "portCode": "PAPAN",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.21063,
+      "longitude": -79.92405,
+      "drawingOrder": "2",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.20042,
+      "longitude": -79.91946,
+      "drawingOrder": "3",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.17906,
+      "longitude": -79.86516,
+      "drawingOrder": "4",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.18298,
+      "longitude": -79.85011,
+      "drawingOrder": "5",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.18203,
+      "longitude": -79.84055,
+      "drawingOrder": "6",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.16197,
+      "longitude": -79.81409,
+      "drawingOrder": "7",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.12259,
+      "longitude": -79.80598,
+      "drawingOrder": "8",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11225,
+      "longitude": -79.76988,
+      "drawingOrder": "9",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.12186,
+      "longitude": -79.7505,
+      "drawingOrder": "10",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.11576,
+      "longitude": -79.70813,
+      "drawingOrder": "11",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.1072,
+      "longitude": -79.69165,
+      "drawingOrder": "12",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.08761,
+      "longitude": -79.67972,
+      "drawingOrder": "13",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.07015,
+      "longitude": -79.67253,
+      "drawingOrder": "14",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.05807,
+      "longitude": -79.65791,
+      "drawingOrder": "15",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.03654,
+      "longitude": -79.64206,
+      "drawingOrder": "16",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.01717,
+      "longitude": -79.61298,
+      "drawingOrder": "17",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.98945,
+      "longitude": -79.58408,
+      "drawingOrder": "18",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.96155,
+      "longitude": -79.57312,
+      "drawingOrder": "19",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.95163,
+      "longitude": -79.57168,
+      "drawingOrder": "20",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.88715,
+      "longitude": -79.51952,
+      "drawingOrder": "21",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.75964,
+      "longitude": -79.48109,
+      "drawingOrder": "22",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 7.95496,
+      "longitude": -79.48752,
+      "drawingOrder": "23",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 7.76691,
+      "longitude": -79.52913,
+      "drawingOrder": "24",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 7.19332,
+      "longitude": -79.95065,
+      "drawingOrder": "25",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 6.95009,
+      "longitude": -80.23331,
+      "drawingOrder": "26",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 6.95611,
+      "longitude": -80.84154,
+      "drawingOrder": "27",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 7.07093,
+      "longitude": -81.84365,
+      "drawingOrder": "28",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 8.35373,
+      "longitude": -90.06154,
+      "drawingOrder": "29",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 9.63653,
+      "longitude": -98.27943,
+      "drawingOrder": "30",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 10.91932,
+      "longitude": -106.49732,
+      "drawingOrder": "31",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 12.20212,
+      "longitude": -114.71522,
+      "drawingOrder": "32",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 13.48492,
+      "longitude": -122.93311,
+      "drawingOrder": "33",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 14.76772,
+      "longitude": -131.151,
+      "drawingOrder": "34",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 16.05052,
+      "longitude": -139.36889,
+      "drawingOrder": "35",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 17.33331,
+      "longitude": -147.58678,
+      "drawingOrder": "36",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 18.61611,
+      "longitude": -155.80467,
+      "drawingOrder": "37",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 20.07741,
+      "longitude": -163.86975,
+      "drawingOrder": "38",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 21.5387,
+      "longitude": -171.93482,
+      "drawingOrder": "39",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 23,
+      "longitude": -179.99989,
+      "drawingOrder": "40",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 23,
+      "longitude": 179.99989,
+      "drawingOrder": "41",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 24.31985,
+      "longitude": 171.83793,
+      "drawingOrder": "42",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 25.63971,
+      "longitude": 163.67596,
+      "drawingOrder": "43",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 26.95956,
+      "longitude": 155.514,
+      "drawingOrder": "44",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 28.27942,
+      "longitude": 147.35204,
+      "drawingOrder": "45",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 29.59927,
+      "longitude": 139.19007,
+      "drawingOrder": "46",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.91913,
+      "longitude": 131.02811,
+      "drawingOrder": "47",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 30.94911,
+      "longitude": 130.64169,
+      "drawingOrder": "48",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 32.07012,
+      "longitude": 128.47888,
+      "drawingOrder": "49",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 33.09197,
+      "longitude": 126.24821,
+      "drawingOrder": "50",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 35.86149,
+      "longitude": 121.0732,
+      "drawingOrder": "51",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 35.92409,
+      "longitude": 120.8524,
+      "drawingOrder": "52",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 35.9285,
+      "longitude": 120.75863,
+      "drawingOrder": "53",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 35.94499,
+      "longitude": 120.67349,
+      "drawingOrder": "54",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 35.95727,
+      "longitude": 120.61094,
+      "drawingOrder": "55",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 36.03505,
+      "longitude": 120.26873,
+      "drawingOrder": "56",
+      "roadDirection": 1
+    },
+    {
+      "latitude": 36.05915,
+      "longitude": 120.26483,
+      "drawingOrder": "57",
+      "roadDirection": 1
+    }
+  ],
+  "availableVoyageNumbers": [
+    11,
+    12,
+    13
+  ]
+}

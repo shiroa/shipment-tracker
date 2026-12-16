@@ -1,0 +1,30 @@
+{
+  "trackingPath": {
+    "trackingGroupReferenceCode": "0000000001",
+    "billOfladingRefCode": null,
+    "fromCity": "Shanghai,SH,Shanghai,China",
+    "toCity": "Ho Chi Minh (Cat Lai),Vietnam",
+    "cgoAvailTm": "2026-11-11 19:00",
+    "pol": "Shanghai-Sha Port Ctn Waigaoqiao Phase V Tml",
+    "pod": "Ho Chi Minh-Cat Lai",
+    "svvd": "1",
+    "currentlyState": "Confirmed",
+    "billNumber": ""
+  },
+  "actualShipment": [
+    {
+      "sequenceNumber": "1",
+      "vesselName": "BEROLINA C",
+      "voyageNo": "016W",
+      "portOfLoading": "Shanghai",
+      "actualShippingDate": null,
+      "expectedDateOfDeparture": "2026-11-07 03:00",
+      "actualDepartureDate": null,
+      "portOfDischarge": "Ho Chi Minh",
+      "estimatedDateOfArrival": "2026-11-11 19:00",
+      "actualArrivalDate": null,
+      "service": "CV2",
+      "transType": "Vessel"
+    }
+  ]
+}
