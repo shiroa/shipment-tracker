@@ -2,6 +2,12 @@
 
 ## 未发布
 
+### 安全加固
+
+- 货物跟踪与船期 Excel/CSV 导出阻止不可信站点字段被识别为公式;JSON 保留原始数据。
+- CDP 仅绑定 `127.0.0.1` 并使用明确的本地 Origin,不再通配放行 WebSocket 来源。
+- 浏览器启动失败自动清理进程,停止时等待退出并在超时后终止,避免 Profile 锁残留。
+
 ### 开源与合规
 
 - 移除 ZIM 与马士基硬编码的第三方前端键:ZIM 改用环境变量 `TRACKTOOL_ZIM_SUBSCRIPTION_KEY`;马士基默认截获官网页面自身请求,可选环境变量 `TRACKTOOL_MAERSK_CONSUMER_KEY` 启用页内直连。

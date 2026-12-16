@@ -17,6 +17,8 @@ from typing import Optional
 
 import websocket
 
+_CDP_ORIGIN = "http://127.0.0.1"
+
 # 常见 Chrome 安装位置
 _CHROME_CANDIDATES = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -37,7 +39,7 @@ class CDP:
     """极简 CDP 客户端(基于 WebSocket)。"""
 
     def __init__(self, ws_url: str, timeout: float = 60):
-        self.ws = websocket.create_connection(ws_url, timeout=timeout)
+        self.ws = websocket.create_connection(ws_url, timeout=timeout, origin=_CDP_ORIGIN)
         self._id = 0
 
     def call(self, method: str, params: dict | None = None, timeout: float = 60) -> dict:
@@ -95,9 +97,10 @@ class BrowserBridge:
         self.profile.mkdir(parents=True, exist_ok=True)
         args = [
             self.chrome_path,
+            "--remote-debugging-address=127.0.0.1",
             f"--remote-debugging-port={self.port}",
             f"--user-data-dir={self.profile}",
-            "--remote-allow-origins=*",
+            f"--remote-allow-origins={_CDP_ORIGIN}",
             "--no-first-run", "--no-default-browser-check",
             "--disable-features=Translate,OptimizationHints",
             "--window-size=1400,950",
@@ -110,39 +113,53 @@ class BrowserBridge:
         if not self.headful:
             args.insert(1, "--headless=new")
         self.proc = subprocess.Popen(args)
-        time.sleep(5)
-        if self.proc.poll() is not None:      # 立刻退出说明参数/环境有问题,别让调用方白等 15 秒
-            raise RuntimeError(
-                f"浏览器启动失败(退出码 {self.proc.returncode})。"
-                f"常见原因:--user-data-dir 不是绝对路径、端口 {self.port} 被占用、"
-                f"或 profile 目录被另一个 Chrome 实例锁住。profile={self.profile}"
-            )
-        page = None
-        for _ in range(10):
-            try:
-                with urllib.request.urlopen(f"http://127.0.0.1:{self.port}/json/list", timeout=5) as r:
-                    targets = json.loads(r.read().decode())
-                page = next((t for t in targets if t.get("type") == "page"), None)
-                if page:
-                    break
-            except Exception:
-                time.sleep(1)
-        if not page:
-            raise RuntimeError("无法连接浏览器调试端口")
-        self.cdp = CDP(page["webSocketDebuggerUrl"])
-        self.cdp.call("Page.enable")
-        self.cdp.call("Runtime.enable")
+        try:
+            time.sleep(5)
+            if self.proc.poll() is not None:  # 立刻退出说明参数/环境有问题,别让调用方白等 15 秒
+                raise RuntimeError(
+                    f"浏览器启动失败(退出码 {self.proc.returncode})。"
+                    f"常见原因:--user-data-dir 不是绝对路径、端口 {self.port} 被占用、"
+                    f"或 profile 目录被另一个 Chrome 实例锁住。profile={self.profile}"
+                )
+            page = None
+            for _ in range(10):
+                try:
+                    with urllib.request.urlopen(f"http://127.0.0.1:{self.port}/json/list", timeout=5) as r:
+                        targets = json.loads(r.read().decode())
+                    page = next((t for t in targets if t.get("type") == "page"), None)
+                    if page:
+                        break
+                except Exception:
+                    time.sleep(1)
+            if not page:
+                raise RuntimeError("无法连接浏览器调试端口")
+            self.cdp = CDP(page["webSocketDebuggerUrl"])
+            self.cdp.call("Page.enable")
+            self.cdp.call("Runtime.enable")
+        except Exception:
+            self.stop()
+            raise
 
     def stop(self) -> None:
         if self.cdp:
             self.cdp.close()
             self.cdp = None
-        if self.proc:
+        proc, self.proc = self.proc, None
+        if proc:
             try:
-                self.proc.terminate()
+                proc.terminate()
             except Exception:
                 pass
-            self.proc = None
+            try:
+                proc.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                try:
+                    proc.kill()
+                    proc.wait(timeout=2)
+                except Exception:
+                    pass
+            except Exception:
+                pass
 
     # ---------- 页面操作 ----------
     def _settled(self, ready_js: str | None) -> bool:

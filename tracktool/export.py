@@ -59,6 +59,25 @@ def _fmt_time(dt: datetime) -> str:
     return dt.strftime("%Y%m%d_%H%M%S")
 
 
+def _set_cell_value(cell, value) -> None:
+    """写入不可信文本时禁止 Excel 将其识别为公式。"""
+    cell.value = value
+    if cell.data_type == "f":
+        cell.data_type = "s"
+
+
+def _csv_row(values) -> list:
+    """防止 CSV 在 Excel 中打开时执行以公式前缀开头的字段。"""
+    safe = []
+    for value in values:
+        if isinstance(value, str) and value:
+            text = value.lstrip(" \t\r\n")
+            if text.startswith(("=", "+", "-", "@")):
+                value = "'" + value
+        safe.append(value)
+    return safe
+
+
 def record_row(rec: TrackRecord) -> list[str]:
     """主结果表的一行,顺序与 _COLUMNS 一致。"""
     cntr = "、".join(c.number for c in rec.containers if c.number) or ""
@@ -113,7 +132,8 @@ def export_excel(records: list[TrackRecord], path: str | Path) -> Path:
     for ri, rec in enumerate(records, start=2):
         values = export_record_row(rec)
         for ci, v in enumerate(values, start=1):
-            c = ws.cell(row=ri, column=ci, value=v)
+            c = ws.cell(row=ri, column=ci)
+            _set_cell_value(c, v)
             c.border = border
             c.alignment = Alignment(vertical="center", wrap_text=(ci == _WRAP_COL))
         fill = _STATUS_FILL.get(rec.status)
@@ -134,7 +154,7 @@ def export_csv(records: list[TrackRecord], path: str | Path) -> Path:
         w = csv.writer(f)
         w.writerow([c[0] for c in _EXPORT_COLUMNS])
         for rec in records:
-            w.writerow(export_record_row(rec))
+            w.writerow(_csv_row(export_record_row(rec)))
     return path
 
 
@@ -217,9 +237,12 @@ def export_voyage_excel(rec: VoyageRecord, path: str | Path) -> Path:
     border = Border(left=thin, right=thin, top=thin, bottom=thin)
 
     lines = voyage_summary_lines(rec)
-    c = ws.cell(row=1, column=1, value=lines[0])
+    c = ws.cell(row=1, column=1)
+    _set_cell_value(c, lines[0])
     c.font = Font(bold=True, size=13, color=_HEADER_FILL)
-    ws.cell(row=2, column=1, value=lines[1]).font = Font(size=9, color="44546A")
+    c = ws.cell(row=2, column=1)
+    _set_cell_value(c, lines[1])
+    c.font = Font(size=9, color="44546A")
 
     head_row = 4
     for ci, (name, width) in enumerate(SCHEDULE_COLUMNS, start=1):
@@ -233,7 +256,8 @@ def export_voyage_excel(rec: VoyageRecord, path: str | Path) -> Path:
 
     for ri, call in enumerate(rec.port_calls, start=head_row + 1):
         for ci, v in enumerate(port_call_row(call), start=1):
-            cell = ws.cell(row=ri, column=ci, value=v)
+            cell = ws.cell(row=ri, column=ci)
+            _set_cell_value(cell, v)
             cell.border = border
             cell.alignment = Alignment(vertical="center",
                                        horizontal="center" if ci in (1, 11, 12) else "left")
@@ -255,11 +279,11 @@ def export_voyage_csv(rec: VoyageRecord, path: str | Path) -> Path:
     with open(path, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         for line in voyage_summary_lines(rec):
-            w.writerow([line])
+            w.writerow(_csv_row([line]))
         w.writerow([])
         w.writerow([c[0] for c in SCHEDULE_COLUMNS])
         for call in rec.port_calls:
-            w.writerow(port_call_row(call))
+            w.writerow(_csv_row(port_call_row(call)))
     return path
 
 
