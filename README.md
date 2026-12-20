@@ -38,7 +38,7 @@ $env:TRACKTOOL_ZIM_SUBSCRIPTION_KEY = "<从 ZIM 官网当前页面请求中取�
 
 ## 普通用户：Windows 免安装版
 
-从 [Releases](https://github.com/shiroa/shipment-tracker/releases) 下载 `船期跟踪台_v1.4.0_Windows_x64.zip`，**完整解压**后双击 `ShipmentTracker\ShipmentTracker.exe`。无需安装 Python，也不需要运行命令或安装依赖。请保留 exe 同级的 `_internal` 目录，不要只单独复制 exe。
+从 [Releases](https://github.com/shiroa/shipment-tracker/releases) 下载 `ShipmentTracker_v1.4.0_Windows_x64.zip`，**完整解压**后双击 `ShipmentTracker\ShipmentTracker.exe`。无需安装 Python，也不需要运行命令或安装依赖。请保留 exe 同级的 `_internal` 目录，不要只单独复制 exe。
 
 目标机需要联网；部分数据源还需要本机安装 Chrome 或 Edge。详细操作见 ZIP 内的 `使用说明.txt`。
 
