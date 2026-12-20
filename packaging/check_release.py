@@ -161,7 +161,7 @@ if ZIP.exists():
             missing_entries = sorted(entry for entry in expected_entries if legal_prefix + entry not in names)
             if missing_entries:
                 problems.append(f"许可清单中有 {len(missing_entries)} 个文件未进入 ZIP")
-            if re.search(r"[A-Za-z]:[\\\\/]", z.read(legal_prefix + "MANIFEST.json").decode("utf-8")):
+            if re.search(r"(?<![A-Za-z0-9])[A-Za-z]:[\\\\/]", z.read(legal_prefix + "MANIFEST.json").decode("utf-8")):
                 problems.append("许可清单含有本机绝对路径")
             print(f"   许可清单: {len(packages)} 个锁定依赖,Python {manifest['python']['version']}")
         except (KeyError, TypeError, ValueError) as exc:
