@@ -72,7 +72,7 @@ powershell -ExecutionPolicy Bypass -File .\打包发布.ps1
 提交通过完整发布后，建立 annotated tag：
 
 ```bat
-git tag -a v1.3.4 -m "船期跟踪台 v1.3.4"
+git tag -a v1.4.0 -m "船期跟踪台 v1.4.0"
 ```
 
 版本号应随实际发布递增；标签只打在通过测试与发布自检的提交上。公开仓库的标签与 Release 应指向同一已验证提交，上传前还需确认业务数据、浏览器 Profile、凭据和本地路径均未进入 Git 历史。
